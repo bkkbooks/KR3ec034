@@ -1,0 +1,126 @@
+canonical_identifier: bkk:krp/KR3ec034/jc/v1
+canonical_location: https://kanripo.org/bkk/KR3ec034/jc/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 食物本草
+  identifiers:
+    krp: KR3ec034
+  tags:
+    kr-categories: KR3ec
+    tls-dates: dat04250
+  source:
+    repository: tls-texts
+    path: data/tls/KR3ec034.xml
+  edition:
+    short: jc
+assets:
+  parts:
+  - {seq: 1, filename: KR3ec034_001-jc.yaml, hash: 'sha256:60f465dca67927ed0ed27a32b0229b19324b2008d38ca574e04fa7c548256cf8'}
+  - {seq: 3, filename: KR3ec034_003-jc.yaml, hash: 'sha256:5daaa79a6c60742847707ca9ef9659fde36d4c59c270802263454e9edfb7642f'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR3ec034_001-jc.markers.yaml, hash: 'sha256:c3834685d7d149d35845bdf2638e95eb513edc2c403345601d02c379b2b6806d'}
+  - {seq: 3, role: markers, filename: assets/KR3ec034_003-jc.markers.yaml, hash: 'sha256:e9f5bf9c83132a4ec2e63e739f0c63d248b7b774668120ba1a0b2dba4d48b4b0'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR3ec034_jc_001-d2.h1s1
+    span:
+    - body
+    - 0
+    - 15869
+  label: 卷上
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3ec034_jc_001-d2d2
+    span:
+    - body
+    - 2
+    - 1576
+  label: 水類
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec034_jc_001-d2d3
+    span:
+    - body
+    - 1576
+    - 4031
+  label: 穀類
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec034_jc_001-d2d4
+    span:
+    - body
+    - 4031
+    - 11217
+  label: 菜類
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec034_jc_001-d2d5
+    span:
+    - body
+    - 11217
+    - 15869
+  label: 果類
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec034_jc_003-d3.h1s1
+    span:
+    - body
+    - 0
+    - 13405
+  label: 卷下
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR3ec034_jc_003-d3d2
+    span:
+    - body
+    - 2
+    - 3368
+  label: 禽類
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec034_jc_003-d3d3
+    span:
+    - body
+    - 3368
+    - 7350
+  label: 獸類
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec034_jc_003-d3d4
+    span:
+    - body
+    - 7350
+    - 10453
+  label: 魚類
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec034_jc_003-d3d5
+    span:
+    - body
+    - 10453
+    - 13405
+  label: 味類
+  type: section
+  level: 2
+hash: sha256:7dc4d2b2b0703cd5edeebd9d953e36b641c8f72bc1e55e549d2e65a780d9bd88
